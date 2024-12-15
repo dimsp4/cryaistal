@@ -45,7 +45,7 @@ export function WalletAddressSection({
 
   const handleWalletSubmit = useCallback(
     (newWalletAddress: string) => {
-      const targetUrl = `/yuna/${characterId}?walletAddress=${newWalletAddress}`;
+      const targetUrl = `/chatbot/${characterId}?walletAddress=${newWalletAddress}`;
 
       if (walletAddress !== newWalletAddress) {
         setIsExiting(true);
@@ -117,7 +117,7 @@ export function WalletAddressSection({
             if (walletAddress) {
               setIsExiting(true);
               setTimeout(() => {
-                router.push(`/yuna/${characterId}`);
+                router.push(`/chatbot/${characterId}`);
               }, 500);
             } else {
               handleWalletSubmit(walletAddressInput);

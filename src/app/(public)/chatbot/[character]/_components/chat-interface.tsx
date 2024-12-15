@@ -41,7 +41,7 @@ export function ChatInterface({
   const askQuestionResponse = use(firstAskQuestionPromise);
 
   const { characterId, characters, setCharacterId } = useCharacter();
-  const characterAvatarImage = `/hero/foot-${characterId}.png`;
+  const characterAvatarImage = "/placeholder.svg";
   const characterPrimaryColor = characters.find(
     (c) => c.id === characterId,
   )?.primary;
@@ -115,7 +115,7 @@ export function ChatInterface({
             ...prev.slice(0, -1),
             {
               role: "assistant",
-              content: "Sorry, Yuna is busy. Please try again.",
+              content: "Sorry, CryAIstal is busy. Please try again.",
               error: true,
               timestamp: new Date(),
             },

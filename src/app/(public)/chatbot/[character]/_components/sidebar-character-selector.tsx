@@ -24,7 +24,7 @@ export function SidebarCharacterSelector({
   const router = useRouter();
 
   return (
-    <div className="w-full">
+    <div className="mt-[300px] w-full">
       <Select
         defaultValue={currentCharacter}
         onValueChange={(value) => {
@@ -33,7 +33,7 @@ export function SidebarCharacterSelector({
             : "";
           setCharacterId(value);
           setTimeout(() => {
-            router.push(`/yuna/${value}${searchParams}`);
+            router.push(`/chatbot/${value}${searchParams}`);
           }, 100);
         }}
       >
@@ -41,7 +41,7 @@ export function SidebarCharacterSelector({
           <SelectValue placeholder="Select a character">
             {characters.find((c) => c.id === currentCharacter)?.name && (
               <>
-                <strong>Yuna</strong>,{" "}
+                <strong>CryAIstal</strong>,{" "}
                 {characters.find((c) => c.id === currentCharacter)?.name}
               </>
             )}

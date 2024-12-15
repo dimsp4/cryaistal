@@ -1,11 +1,10 @@
 import { Suspense } from "react";
 
-import { ChatInterfaceSkeleton } from "@/app/(public)/yuna/[character]/_components/chat-interface-skeleton";
+import { ChatInterfaceSkeleton } from "@/app/(public)/chatbot/[character]/_components/chat-interface-skeleton";
 import { askQuestion } from "@/app/action";
 import type { AIResponse } from "@/app/types";
 import { ChatInterface } from "./_components/chat-interface";
 import { SidebarCharacterSelector } from "./_components/sidebar-character-selector";
-import { VideoDisplay } from "./_components/video-display";
 
 export const maxDuration = 300; // 5 minutes
 
@@ -26,7 +25,6 @@ export default async function CharacterPage({
 
   return (
     <div className="relative min-h-screen overflow-hidden">
-      <VideoDisplay character={character} />
       <div className="container relative mx-auto px-4 pt-[116px] pb-12">
         <div className="flex flex-col lg:flex-row">
           <div className="w-full lg:w-1/3">
