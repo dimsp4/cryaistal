@@ -1,16 +1,15 @@
 "use client";
 
 import Header from "@/components/header";
+import { isSafari } from "@/utils/boolean";
 import { cn } from "@/utils/classname";
-import Spline from "@splinetool/react-spline";
-import { ArrowUpRightIcon, LoaderIcon } from "lucide-react";
+import { motion } from "framer-motion";
+import { ArrowUpRightIcon } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import Marquee from "react-fast-marquee";
 import { useMediaQuery } from "usehooks-ts";
-import { motion } from "framer-motion";
-import { isSafari } from "@/utils/boolean";
 
 const navItems = [
   {
@@ -44,12 +43,7 @@ const partnerItems = [
   "/assets/home/section-3/partner-10.png",
 ];
 
-interface Section1Props {
-  isLoading: boolean;
-  setIsLoading: (isLoading: boolean) => void;
-}
-
-export default function Section1({ isLoading, setIsLoading }: Section1Props) {
+export default function Section1() {
   const isDesktop = useMediaQuery("(min-width: 769px)");
 
   const [isSticky, setIsSticky] = useState(false);
@@ -67,12 +61,14 @@ export default function Section1({ isLoading, setIsLoading }: Section1Props) {
   }, []);
 
   return (
-    <section className="relative w-full">
+    <section className="relative w-full bg-[url('/assets/home/section-1/bg-color.png')] bg-[length:1600px_1600px] bg-no-repeat" style={{
+      backgroundPosition: "center -200px",
+    }}>
       {isDesktop ? (
         <>
           <div className="container mx-auto max-w-6xl px-4">
             <div className="h-full w-full overflow-hidden">
-              <div>
+              <div className="py-64">
                 <video
                   src={`/assets/home/section-1/bg-video.${isSafari ? "mov" : "webm"}`}
                   autoPlay
@@ -83,18 +79,7 @@ export default function Section1({ isLoading, setIsLoading }: Section1Props) {
                   preload="auto"
                 />
               </div>
-              <div>
-                <video
-                  src={`/assets/home/section-1/bg-video.${isSafari ? "mov" : "webm"}`}
-                  autoPlay
-                  loop
-                  muted
-                  className="-mt-8 h-auto w-full object-cover object-bottom opacity-50"
-                  playsInline
-                  preload="auto"
-                />
-              </div>
-              <div>
+              <div className="pt-48">
                 <video
                   src="/assets/home/section-1/bg-video-2.webm"
                   autoPlay
@@ -107,7 +92,7 @@ export default function Section1({ isLoading, setIsLoading }: Section1Props) {
               </div>
             </div>
           </div>
-          <div className="absolute left-0 top-0 h-full w-full bg-[url('/assets/home/section-1/bg-gradient.png')] bg-cover bg-bottom bg-no-repeat">
+          <div className="absolute left-0 top-0 h-full w-full bg-cover bg-bottom bg-no-repeat">
             <div className="container mx-auto max-w-6xl px-4">
               <Header />
               <div className="h-full w-full pt-16">
@@ -132,41 +117,21 @@ export default function Section1({ isLoading, setIsLoading }: Section1Props) {
                     <ArrowUpRightIcon className="h-4 w-4 text-white" />
                   </Link>
                 </div>
-                <div className="relative flex h-[800px] flex-col items-center justify-center overflow-hidden">
-                  <div className="h-full w-full scale-[150%]">
-                    <Spline
-                      scene={
-                        "https://prod.spline.design/TqM8pKC6mDykToT9/scene.splinecode"
-                      }
-                      className="!h-[720px] min-h-[720px] !w-full"
-                      onLoad={() => setIsLoading(false)}
-                    ></Spline>
-                  </div>
-                  {isLoading && (
-                    <div className="absolute left-0 top-0 h-full w-full">
-                      <div className="flex h-[800px] w-full items-center justify-center">
-                        <LoaderIcon className="h-12 w-12 animate-spin text-white/50" />
-                      </div>
-                    </div>
-                  )}
+                <div className="flex items-center justify-center">
+                  <Image
+                    src="/assets/home/section-1/char-bg.png"
+                    alt=""
+                    width={1080}
+                    height={1080}
+                    className="h-[720px] w-auto scale-[150%]"
+                    priority
+                  />
                 </div>
               </div>
             </div>
             <div className="container mx-auto -mt-24 max-w-6xl px-4">
               <div className="mb-20">
                 <motion.div
-                  // style={{
-                  //   position: isSticky ? "fixed" : "relative",
-                  //   top: isSticky ? 0 : 130,
-                  //   left: 0,
-                  //   right: 0,
-                  //   y: headerY,
-                  //   zIndex: 1000,
-                  // }}
-                  // transition={{
-                  //   duration: 1000,
-                  //   ease: [0.32, 0.72, 0, 1],
-                  // }}
                   className={cn(
                     "fixed left-0 right-0 top-0 z-50 opacity-100 transition-all duration-1000",
                     !isSticky ? "-top-[200px] opacity-0" : "top-0 opacity-100",
@@ -295,13 +260,6 @@ export default function Section1({ isLoading, setIsLoading }: Section1Props) {
               </Link>
             </div>
 
-            <Spline
-              scene={
-                "https://prod.spline.design/TqM8pKC6mDykToT9/scene.splinecode"
-              }
-              className="!h-[550px] min-h-[550px] !w-full"
-              onLoad={() => setIsLoading(false)}
-            ></Spline>
             <div
               id="partners"
               className="flex flex-col items-center justify-center"

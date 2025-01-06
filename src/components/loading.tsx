@@ -7,29 +7,26 @@ import { useEffect, useState } from "react";
 
 interface LoadingProps {
   children: React.ReactNode;
-  isLoaded: boolean;
 }
 
-const Loading = ({ children, isLoaded }: LoadingProps) => {
+const Loading = ({ children }: LoadingProps) => {
   const [progress, setProgress] = useState<number>(0);
   const [isLoading, setIsLoading] = useState<boolean>(true);
 
   useEffect(() => {
-    if (isLoaded) {
-      const interval = setInterval(() => {
-        setProgress((prev) => {
-          if (prev >= 100) {
-            clearInterval(interval);
-            setIsLoading(false);
-            return prev;
-          }
-          return prev + 1;
-        });
-      }, 20);
+    const interval = setInterval(() => {
+      setProgress((prev) => {
+        if (prev >= 100) {
+          clearInterval(interval);
+          setIsLoading(false);
+          return prev;
+        }
+        return prev + 1;
+      });
+    }, 20);
 
-      return () => clearInterval(interval);
-    }
-  }, [isLoaded]);
+    return () => clearInterval(interval);
+  }, []);
 
   return (
     <>

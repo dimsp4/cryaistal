@@ -82,7 +82,7 @@ export default function RootLayout({
             fontRobotoMono.variable,
             fontClashDisplay.variable,
             fontEpilogue.variable,
-            "bg-black font-roboto-mono antialiased ",
+            "bg-[#210731] font-roboto-mono antialiased ",
           )}
         >
           <ThemeProvider

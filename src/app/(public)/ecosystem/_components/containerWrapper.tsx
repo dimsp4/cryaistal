@@ -1,4 +1,4 @@
-import Loading from "@/components/loading"
+import Loading from "@/components/loading";
 
 interface IContainerWrapper {
     children: React.ReactNode;
@@ -8,10 +8,10 @@ interface IContainerWrapper {
 /**
  * For Preventing ClientSideRender
  */
-const ContainerWrapper = ({ children, isLoaded }: IContainerWrapper) => {
+const ContainerWrapper = ({ children }: IContainerWrapper) => {
     return (
-        <Loading isLoaded={true}>
-            <div className="bg-cryaistal bg-[length:120%_300%] bg-top">
+        <Loading>
+            <div className="bg-[length:120%_300%] bg-top">
                 {children}
             </div>
         </Loading>

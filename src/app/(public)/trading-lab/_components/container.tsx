@@ -3,7 +3,7 @@ import Section1 from "./section-1";
 
 export default function Container() {
   return (
-    <Loading isLoaded={true}>
+    <Loading>
       <Section1 />
     </Loading>
   );

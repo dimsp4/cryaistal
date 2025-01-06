@@ -5,7 +5,7 @@ import { isSafari } from "@/utils/boolean";
 
 export default function Section1() {
   return (
-    <section className="relative w-full bg-cryaistal bg-[length:120%_300%] bg-top">
+    <section className="relative w-full bg-[length:120%_300%] bg-top">
       <div className="">
         <div className="absolute bottom-0 top-0 w-full overflow-hidden">
           <div className="-mr-[800px] -mt-[480px]">
