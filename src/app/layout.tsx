@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     url: SITE_CONFIG.url,
     images: [
       {
-        url: "/previews.png",
+        url: "/banner.png",
         alt: "Preview",
       },
     ],
