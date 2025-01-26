@@ -1,13 +1,13 @@
 "use client";
 
 import { cn } from "@/utils/classname";
+import { motion } from "framer-motion";
 import { ChevronDownIcon } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { Sheet, SheetContent, SheetTrigger } from "./sheet";
-import { motion } from "framer-motion";
 import { useMediaQuery } from "usehooks-ts";
+import { Sheet, SheetContent, SheetTrigger } from "./sheet";
 
 const navItems = [
   {
@@ -85,10 +85,10 @@ export default function Header({ isAbsolute }: { isAbsolute?: boolean }) {
                   return (
                     <div className="relative" key={index}>
                       <button
-                        className="flex flex-row items-center gap-2"
+                        className="flex flex-row items-center gap-2  text-white transition-all hover:opacity-50"
                         onClick={() => setIsOpen(!isOpen)}
                       >
-                        <span className="text-xl font-medium text-white">
+                        <span className="text-xl font-medium ">
                           {item?.title}
                         </span>
                         <ChevronDownIcon
@@ -114,7 +114,7 @@ export default function Header({ isAbsolute }: { isAbsolute?: boolean }) {
                                 return (
                                   <Link
                                     href={link?.href}
-                                    className="flex items-center gap-2 rounded-lg px-2 py-2 hover:bg-white/10"
+                                    className="flex items-center group gap-2 rounded-lg px-2 py-2 hover:bg-white/10"
                                     key={index}
                                   >
                                     <div className="flex h-8 w-8 items-center justify-center rounded-full border border-white/25 bg-white/10">
@@ -126,7 +126,7 @@ export default function Header({ isAbsolute }: { isAbsolute?: boolean }) {
                                         className="h-4 w-auto"
                                       />
                                     </div>
-                                    <span className="text-base font-medium text-white">
+                                    <span className="text-base font-medium text-white group-hover:opacity-50">
                                       {link?.title}
                                     </span>
                                   </Link>
@@ -143,10 +143,11 @@ export default function Header({ isAbsolute }: { isAbsolute?: boolean }) {
                 return (
                   <Link
                     href={item?.href}
-                    className="text-xl font-medium text-white"
                     key={index}
                   >
-                    {item?.title}
+                    <span className="text-xl font-medium text-white transition-all hover:opacity-50">
+                      {item?.title}
+                    </span>
                   </Link>
                 );
               })}
@@ -161,10 +162,10 @@ export default function Header({ isAbsolute }: { isAbsolute?: boolean }) {
             return (
               <div className="relative" key={index}>
                 <button
-                  className="flex items-center gap-2"
+                  className="flex items-center gap-2 text-white transition-all hover:opacity-50"
                   onClick={() => setIsOpen(!isOpen)}
                 >
-                  <span className="text-sm font-medium text-white">
+                  <span className="text-sm font-medium ">
                     {item?.title}
                   </span>
                   <ChevronDownIcon className="h-4 w-4 text-white" />
@@ -209,7 +210,7 @@ export default function Header({ isAbsolute }: { isAbsolute?: boolean }) {
           return (
             <Link
               href={item?.href}
-              className="text-sm font-medium text-white"
+              className="text-sm font-medium text-white transition-all hover:opacity-50"
               key={index}
             >
               {item?.title}
@@ -220,7 +221,7 @@ export default function Header({ isAbsolute }: { isAbsolute?: boolean }) {
       <div>
         <Link href="/" className="text-2xl font-bold text-white">
           <Image
-            src="/assets/components/header/logo.png"
+            src="/assets/components/header/logo-web.png"
             alt=""
             width={480}
             height={480}

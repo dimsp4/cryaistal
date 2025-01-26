@@ -72,7 +72,7 @@ export default function Section8() {
             <div>
               <h4 className="text-2xl font-bold text-white">
                 <Image
-                  src="/assets/home/section-8/logo.png"
+                  src="/assets/home/section-8/logo-web.png"
                   alt=""
                   width={480}
                   height={480}

@@ -179,7 +179,7 @@ export default function ChatSection({
         <div className="z-0 overflow-hidden">
           {chatbotType === "GOOD" ? (
             <video
-              src="/assets/chatbot/good-video.mp4"
+              src="/assets/chatbot/good.mp4"
               autoPlay
               loop
               muted
@@ -187,7 +187,7 @@ export default function ChatSection({
             />
           ) : (
             <video
-              src="/assets/chatbot/evil-video.mp4"
+              src="/assets/chatbot/evil.mp4"
               autoPlay
               loop
               muted
