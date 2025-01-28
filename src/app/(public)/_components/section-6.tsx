@@ -12,7 +12,7 @@ export default function Section6() {
             data-aos="fade-up"
             data-aos-delay="400"
           >
-            DEPLOY ON YOUR OWN
+            DEPLOY YOUR OWN TRADING AGENT
           </h2>
           <div className="aspect-video w-full rounded-lg border border-white/25 bg-white/5">
           </div>

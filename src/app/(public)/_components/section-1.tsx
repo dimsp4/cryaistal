@@ -22,12 +22,12 @@ const navItems = [
     href: "#features",
   },
   {
-    title: "TOKENOMICS",
-    href: "#tokenomics",
+    title: "DEPLOY",
+    href: "#deploy",
   },
   {
-    title: "ROADMAP",
-    href: "#roadmap",
+    title: "TOKENOMICS",
+    href: "#tokenomics",
   },
 ];
 
