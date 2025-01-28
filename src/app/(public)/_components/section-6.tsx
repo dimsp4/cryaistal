@@ -1,3 +1,5 @@
+import { ArrowUpRightIcon } from "lucide-react";
+import Link from "next/link";
 
 export default function Section6() {
   return (
@@ -15,6 +17,19 @@ export default function Section6() {
             DEPLOY YOUR OWN TRADING AGENT
           </h2>
           <div className="aspect-video w-full rounded-lg border border-white/25 bg-white/5">
+          </div>
+          <div className="flex justify-center mt-8">
+            <Link
+              href="/quantxt-agent"
+              className="flex items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-8 py-4 hover:animate-shake md:justify-start"
+              data-aos="fade-up"
+              data-aos-delay="600"
+            >
+              <span className="font-clash-display text-sm font-normal text-white">
+                DEPLOY YOUR AI AGENT
+              </span>
+              <ArrowUpRightIcon className="h-4 w-4 text-white" />
+            </Link>
           </div>
         </div>
       </div>
