@@ -44,18 +44,7 @@ const navItems = [
       },
     ],
   },
-  {
-    title: "GITHUB",
-    href: process.env.NEXT_PUBLIC_GITHUB_URL ?? '',
-  },
-  {
-    title: "TWITTER",
-    href: process.env.NEXT_PUBLIC_X_URL ?? '',
-  },
-  {
-    title: "BUY $QUANTXT",
-    href: process.env.NEXT_PUBLIC_BUY_URL ?? '',
-  },
+
 ];
 
 export default function Header({ isAbsolute }: { isAbsolute?: boolean }) {
@@ -70,98 +59,110 @@ export default function Header({ isAbsolute }: { isAbsolute?: boolean }) {
       }
     >
       {!isDesktop && (
-        <Sheet>
-          <SheetTrigger>
-            <svg
-              className="cursor-pointer md:hidden"
-              width="24"
-              height="25"
-              viewBox="0 0 24 25"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                d="M16 18.5V20.5H5V18.5H16ZM21 11.5V13.5H3V11.5H21ZM19 4.5V6.5H8V4.5H19Z"
-                fill="white"
-              />
-            </svg>
-          </SheetTrigger>
-          <SheetContent side="left" className="w-[320px]">
-            <div className="mt-8 flex flex-col gap-6">
-              {navItems?.map((item, index) => {
-                if (item?.links) {
-                  return (
-                    <div className="relative" key={index}>
-                      <button
-                        className="flex flex-row items-center gap-2  text-white transition-all hover:opacity-50"
-                        onClick={() => setIsOpen(!isOpen)}
-                      >
-                        <span className="text-xl font-medium ">
-                          {item?.title}
-                        </span>
-                        <ChevronDownIcon
-                          className={cn(
-                            "h-8 w-8 transform text-white transition duration-1000 ease-in-out",
-                            {
-                              "-rotate-180": !isOpen,
-                            },
-                          )}
-                        />
-                      </button>
-                      {isOpen && (
-                        <motion.div
-                          className="flex flex-col"
-                          initial={{ height: 0, opacity: 0 }}
-                          animate={{ height: "auto", opacity: 1 }}
-                          exit={{ height: 0, opacity: 0 }}
-                          transition={{ duration: 0.5, ease: "easeInOut" }}
+        <div className="flex items-center gap-4">
+          <Sheet>
+            <SheetTrigger>
+              <svg
+                className="cursor-pointer md:hidden"
+                width="32"
+                height="32"
+                viewBox="0 0 24 25"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M16 18.5V20.5H5V18.5H16ZM21 11.5V13.5H3V11.5H21ZM19 4.5V6.5H8V4.5H19Z"
+                  fill="white"
+                />
+              </svg>
+            </SheetTrigger>
+            <SheetContent side="left" className="w-[320px]">
+              <div className="mt-8 flex flex-col gap-6">
+                {navItems?.map((item, index) => {
+                  if (item?.links) {
+                    return (
+                      <div className="relative" key={index}>
+                        <button
+                          className="flex flex-row items-center gap-2  text-white transition-all hover:opacity-50"
+                          onClick={() => setIsOpen(!isOpen)}
                         >
-                          <div className="mt-3">
-                            <div className="ml-3 flex flex-col">
-                              {item?.links?.map((link, index) => {
-                                return (
-                                  <Link
-                                    href={link?.href}
-                                    className="flex items-center group gap-2 rounded-lg px-2 py-2 hover:bg-white/10"
-                                    key={index}
-                                  >
-                                    <div className="flex h-8 w-8 items-center justify-center rounded-full border border-white/25 bg-white/10">
-                                      <Image
-                                        src={link?.icon}
-                                        alt=""
-                                        width={480}
-                                        height={480}
-                                        className="h-4 w-auto"
-                                      />
-                                    </div>
-                                    <span className="text-base font-medium text-white group-hover:opacity-50">
-                                      {link?.title}
-                                    </span>
-                                  </Link>
-                                );
-                              })}
+                          <span className="text-xl font-medium ">
+                            {item?.title}
+                          </span>
+                          <ChevronDownIcon
+                            className={cn(
+                              "h-8 w-8 transform text-white transition duration-1000 ease-in-out",
+                              {
+                                "-rotate-180": !isOpen,
+                              },
+                            )}
+                          />
+                        </button>
+                        {isOpen && (
+                          <motion.div
+                            className="flex flex-col"
+                            initial={{ height: 0, opacity: 0 }}
+                            animate={{ height: "auto", opacity: 1 }}
+                            exit={{ height: 0, opacity: 0 }}
+                            transition={{ duration: 0.5, ease: "easeInOut" }}
+                          >
+                            <div className="mt-3">
+                              <div className="ml-3 flex flex-col">
+                                {item?.links?.map((link, index) => {
+                                  return (
+                                    <Link
+                                      href={link?.href}
+                                      className="flex items-center group gap-2 rounded-lg px-2 py-2 hover:bg-white/10"
+                                      key={index}
+                                    >
+                                      <div className="flex h-8 w-8 items-center justify-center rounded-full border border-white/25 bg-white/10">
+                                        <Image
+                                          src={link?.icon}
+                                          alt=""
+                                          width={480}
+                                          height={480}
+                                          className="h-4 w-auto"
+                                        />
+                                      </div>
+                                      <span className="text-base font-medium text-white group-hover:opacity-50">
+                                        {link?.title}
+                                      </span>
+                                    </Link>
+                                  );
+                                })}
+                              </div>
                             </div>
-                          </div>
-                        </motion.div>
-                      )}
-                    </div>
-                  );
-                }
+                          </motion.div>
+                        )}
+                      </div>
+                    );
+                  }
 
-                return (
-                  <Link
-                    href={item?.href}
-                    key={index}
-                  >
-                    <span className="text-xl font-medium text-white transition-all hover:opacity-50">
-                      {item?.title}
-                    </span>
-                  </Link>
-                );
-              })}
-            </div>
-          </SheetContent>
-        </Sheet>
+                  return (
+                    <Link
+                      href={item?.href}
+                      key={index}
+                    >
+                      <span className="text-xl font-medium text-white transition-all hover:opacity-50">
+                        {item?.title}
+                      </span>
+                    </Link>
+                  );
+                })}
+              </div>
+            </SheetContent>
+          </Sheet>
+          <Link href="/" className="text-2xl font-bold text-white">
+            <Image
+              src="/assets/components/header/logo-web.png"
+              alt=""
+              width={480}
+              height={480}
+              className="h-8 w-auto"
+              objectFit="contain"
+            />
+          </Link>
+        </div>
       )}
 
       <div className="hidden items-center gap-8 md:flex">
@@ -226,7 +227,7 @@ export default function Header({ isAbsolute }: { isAbsolute?: boolean }) {
           );
         })}
       </div>
-      <div>
+      <div className="hidden md:block">
         <Link href="/" className="text-2xl font-bold text-white">
           <Image
             src="/assets/components/header/logo-web.png"
@@ -238,7 +239,7 @@ export default function Header({ isAbsolute }: { isAbsolute?: boolean }) {
           />
         </Link>
       </div>
-      <div className="hidden items-center gap-4 md:gap-8 pl-16 md:flex">
+      <div className="items-center gap-4 md:gap-8  flex">
         <Link
           href={process.env.NEXT_PUBLIC_GITHUB_URL ?? ''}
         >
