@@ -27,12 +27,8 @@ const items = [
     title: "CONNECT",
     links: [
       {
-        title: "Community",
-        href: process.env.NEXT_PUBLIC_COMMUNITY_URL ?? '',
-      },
-      {
-        title: "Docs",
-        href: process.env.NEXT_PUBLIC_DOCS_URL ?? '',
+        title: "Github",
+        href: process.env.NEXT_PUBLIC_GITHUB_URL ?? '',
       },
       {
         title: "Chatbot",
@@ -46,18 +42,6 @@ const items = [
       {
         title: "Twitter",
         href: process.env.NEXT_PUBLIC_X_URL ?? '',
-      },
-      {
-        title: "Instagram",
-        href: process.env.NEXT_PUBLIC_INSTAGRAM_URL ?? '',
-      },
-      {
-        title: "Discord",
-        href: process.env.NEXT_PUBLIC_DISCORD_URL ?? '',
-      },
-      {
-        title: "Telegram",
-        href: process.env.NEXT_PUBLIC_TELEGRAM_URL ?? '',
       },
     ],
   },
