@@ -1,7 +1,6 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import Loading from "@/components/loading";
 import { useState } from "react";
 import ContainerWrapper from "./containerWrapper";
 
@@ -26,8 +25,8 @@ export default function Container() {
     <ContainerWrapper isLoading={isLoading}>
       <Section1 isLoading={isLoading} setIsLoading={setIsLoading} />
       <Section4 />
-      <Section5 />
       <Section6 />
+      <Section5 />
       <Section7 />
       <Section8 />
     </ContainerWrapper>

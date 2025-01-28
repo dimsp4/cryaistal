@@ -201,14 +201,24 @@ export default function Section1({ isLoading, setIsLoading }: Section1Props) {
                     INCEPTION PARTNER OF
                   </div>
                   <div data-aos="fade-up" data-aos-delay="200">
-                    <Image
-                      src="/assets/home/section-3/partner-main.png"
-                      alt="logo"
-                      width={480}
-                      height={480}
-                      className="h-24 w-auto opacity-75"
-                      priority
-                    />
+                    <div className="flex items-center gap-4">
+                      <Image
+                        src="/assets/home/section-3/partner-main.png"
+                        alt="logo"
+                        width={480}
+                        height={480}
+                        className="h-24 w-auto opacity-75"
+                        priority
+                      />
+                      <Image
+                        src="/assets/home/section-3/partner-secondary.png"
+                        alt="logo"
+                        width={480}
+                        height={480}
+                        className="h-24 w-auto opacity-75"
+                        priority
+                      />
+                    </div>
                   </div>
                 </div>
                 <div className="relative left-1/2 right-1/2 -mx-[50vw] w-screen py-16">
@@ -302,14 +312,24 @@ export default function Section1({ isLoading, setIsLoading }: Section1Props) {
                 INCEPTION PARTNER OF
               </div>
               <div data-aos="zoom-in" data-aos-delay="200">
-                <Image
-                  src="/assets/home/section-3/partner-main.png"
-                  alt="logo"
-                  width={480}
-                  height={480}
-                  className="h-16 w-auto opacity-75 md:h-24"
-                  priority
-                />
+                <div className="flex items-center gap-4">
+                  <Image
+                    src="/assets/home/section-3/partner-main.png"
+                    alt="logo"
+                    width={480}
+                    height={480}
+                    className="h-16 w-auto opacity-75 md:h-24"
+                    priority
+                  />
+                  <Image
+                    src="/assets/home/section-3/partner-secondary.png"
+                    alt="logo"
+                    width={480}
+                    height={480}
+                    className="h-16 w-auto opacity-75 md:h-24"
+                    priority
+                  />
+                </div>
               </div>
             </div>
             <div className="py-8">
