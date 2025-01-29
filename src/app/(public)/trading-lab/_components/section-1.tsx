@@ -54,7 +54,7 @@ export default function Section1() {
                 data-aos="fade-up"
                 data-aos-delay="1400"
               >
-                The CryAIstal Trading Forge is where innovation meets strategy,
+                The QuantXT Trading Forge is where innovation meets strategy,
                 crafting cutting-edge AI-driven trading solutions across top blockchain
                 networks like Solana, Ethereum, hyperliquid, and Binance Smart Chain.
                 <br />
