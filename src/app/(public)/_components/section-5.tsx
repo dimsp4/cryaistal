@@ -28,7 +28,7 @@ export default function Section5() {
                 <p className="text-xs font-normal text-[#EFCEE3] md:text-base">
                   QuantXT&apos;s tokenomics promote growth <br /> and
                   long-term $QUANTXT holding with
-                  <br /> ERC-20 and $ETH for liquidity
+                  <br /> ERC-20 and $SOL for liquidity
                 </p>
               </div>
             </div>
