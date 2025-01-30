@@ -53,7 +53,7 @@ export default function Section2() {
                     className="flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-6 py-3 hover:animate-shake md:px-8 md:py-4"
                   >
                     <span className="font-clash-display text-sm font-normal text-white">
-                      VIEW IN DOCS
+                      VIEW IN GITHUB
                     </span>
                     <ArrowUpRightIcon className="h-4 w-4 text-white" />
                   </Link>
@@ -83,7 +83,7 @@ export default function Section2() {
                     className="flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-6 py-3 hover:animate-shake md:px-8 md:py-4"
                   >
                     <span className="font-clash-display text-sm font-normal text-white">
-                      VIEW IN DOCS
+                      VIEW IN GITHUB
                     </span>
                     <ArrowUpRightIcon className="h-4 w-4 text-white" />
                   </Link>
@@ -134,7 +134,7 @@ export default function Section2() {
                     className="flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-6 py-3 hover:animate-shake md:px-8 md:py-4"
                   >
                     <span className="font-clash-display text-sm font-normal text-white">
-                      VIEW IN DOCS
+                      VIEW IN GITHUB
                     </span>
                     <ArrowUpRightIcon className="h-4 w-4 text-white" />
                   </Link>
@@ -176,7 +176,7 @@ export default function Section2() {
                     className="flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-6 py-3 hover:animate-shake md:px-8 md:py-4"
                   >
                     <span className="font-clash-display text-sm font-normal text-white">
-                      VIEW IN DOCS
+                      VIEW IN GITHUB
                     </span>
                     <ArrowUpRightIcon className="h-4 w-4 text-white" />
                   </Link>
@@ -222,7 +222,7 @@ export default function Section2() {
                     className="flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-6 py-3 hover:animate-shake md:px-8 md:py-4"
                   >
                     <span className="font-clash-display text-sm font-normal text-white">
-                      VIEW IN DOCS
+                      VIEW IN GITHUB
                     </span>
                     <ArrowUpRightIcon className="h-4 w-4 text-white" />
                   </Link>
