@@ -1,7 +1,10 @@
 import { ArrowUpRightIcon } from "lucide-react";
 import Link from "next/link";
+import { useRef } from "react";
 
 export default function Section6() {
+  const videoRef = useRef<HTMLVideoElement>(null);
+
   return (
     <section
       id="video"
@@ -16,9 +19,10 @@ export default function Section6() {
           >
             DEPLOY YOUR OWN TRADING AGENT
           </h2>
-          <div className="aspect-video w-full rounded-lg border border-white/25 overflow-hidden bg-white/5">
+          <div className="aspect-video relative w-full rounded-lg border border-white/25 overflow-hidden bg-white/5">
             <video
-              src="/assets/home/section-6/video.mp4"
+              ref={videoRef}
+              src="/assets/home/section-6/bg-video.mp4"
               className="h-full w-full object-cover"
               controls
             />
