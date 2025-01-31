@@ -8,7 +8,7 @@ export default function Section5() {
           <div className="order-last col-span-12 md:order-first md:col-span-6">
             <div className="md:px-12" data-aos="fade-up" data-aos-delay="400">
               <video
-                src={`/assets/home/section-5/video.${isSafari ? "mov" : "webm"}`}
+                src={`/assets/home/section-5/token-video.${isSafari ? "mov" : "webm"}`}
                 autoPlay
                 loop
                 muted
