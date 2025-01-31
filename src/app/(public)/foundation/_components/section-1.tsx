@@ -98,12 +98,12 @@ export default function Section1() {
                 data-aos-delay="1200"
               >
                 With over 51 million active crypto traders worldwide,
-                QuantXT is more than a platformit’s a movement. By providing tools
+                QuantXT is more than a platform it’s a movement. By providing tools
                 that were once reserved for elite institutions, QuantXT opens the door
                 for anyone to participate in the ever-evolving world of cryptocurrency trading.
                 <br />
                 <br />
-                QuantXT isn’t just keeping pace with the future of cryptoit’s shaping it
+                QuantXT isn’t just keeping pace with the future of crypto it’s shaping it
               </p>
             </div>
           </div>

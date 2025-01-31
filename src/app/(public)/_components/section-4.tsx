@@ -106,7 +106,7 @@ export default function Section4() {
                       </h4>
                       <p className="text-xs font-normal text-white/50">
                         QuantXT&apos;s advanced partnerships with X (via
-                        a16z), leading Discord Aloha communities, and the top 10
+                        ElizaOS), leading Discord Aloha communities, and the top 10
                         most-utiized Telegram trading bots enable robus data
                         convergence.
                       </p>

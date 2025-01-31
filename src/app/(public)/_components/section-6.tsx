@@ -16,11 +16,16 @@ export default function Section6() {
           >
             DEPLOY YOUR OWN TRADING AGENT
           </h2>
-          <div className="aspect-video w-full rounded-lg border border-white/25 bg-white/5">
+          <div className="aspect-video w-full rounded-lg border border-white/25 overflow-hidden bg-white/5">
+            <video
+              src="/assets/home/section-6/video.mp4"
+              className="h-full w-full object-cover"
+              controls
+            />
           </div>
           <div className="flex justify-center mt-8">
             <Link
-              href="/quantxt-agent"
+              href={process.env.NEXT_PUBLIC_GITHUB_URL ?? ''}
               className="flex items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-8 py-4 hover:animate-shake md:justify-start"
               data-aos="fade-up"
               data-aos-delay="600"
