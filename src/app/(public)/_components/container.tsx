@@ -26,7 +26,7 @@ export default function Container() {
       <Section1 isLoading={isLoading} setIsLoading={setIsLoading} />
       <Section4 />
       <Section6 />
-      <Section5 />
+      {/* <Section5 /> */}
       <Section7 />
       <Section8 />
     </ContainerWrapper>
